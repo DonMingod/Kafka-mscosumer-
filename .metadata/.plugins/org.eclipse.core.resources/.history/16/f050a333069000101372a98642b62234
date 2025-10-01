@@ -1,0 +1,13 @@
+package com.huisa.entitykafka;
+
+import org.springframework.kafka.annotation.KafkaListener;
+import org.springframework.stereotype.Service;
+
+@Service
+public class KafkaConsumer {
+   
+	@KafkaListener(topics = "produc_topic", groupId = "group-id")
+	public void cosume (String message) {
+		
+	}
+}

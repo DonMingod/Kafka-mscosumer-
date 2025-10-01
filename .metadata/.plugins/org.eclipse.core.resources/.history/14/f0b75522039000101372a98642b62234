@@ -1,0 +1,5 @@
+package com.huisa.entitykafka;
+
+public class KafkaConsumer {
+
+}
